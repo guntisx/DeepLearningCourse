@@ -19,8 +19,8 @@ Code for my Deep Learning Course at University of Latvia
 16. Innovation: https://youtu.be/1Vhh_dYOu0I (Mystery3: Agentive evolutionary learning needs no training data)
 17. Technological Evolution https://youtu.be/wIJnvCqKPXM (Mystery2: Incremental 1-shot memory for continuous learning)
 18. Egocentric Viewpoint https://youtu.be/t3-InC9VEko (Mystery1: Concept creation; Sutton https://youtu.be/w177Ov-Y3gc)
-19. LLM state-of-the-art 2027 (beginning): https://youtu.be/SKLoMUQKvUY (Original: https://youtu.be/kCc8FmEb1nY ) 
-20. Problems/Opportunities 2027 (beginning): https://youtu.be/xdcbnfNqtUA (Original: https://youtu.be/kCc8FmEb1nY ) 
+19. LLM state-of-the-art 2027 (beginning): https://youtu.be/SKLoMUQKvUY (Original: https://youtu.be/Ghu6Od2nCuA ) 
+20. Problems/Opportunities 2027 (beginning): https://youtu.be/xdcbnfNqtUA (Original: https://youtu.be/Ghu6Od2nCuA ) 
 <!-- 
 16. PromptEngineering (using LLMs):
 17. HuggingFace (using DNNs):
